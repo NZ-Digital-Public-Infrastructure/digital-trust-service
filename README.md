@@ -56,7 +56,7 @@ The production VICAL can be downloaded here:
 ```
 https://tfa.digital.govt.nz/cf4e1b17-b982-4b2e-bbda-b4f32083fd4b/vicals/public/latest
 ```
-The sandbox DTS root CA certificate can be retrieved here:
+The production DTS root CA certificate can be retrieved here:
 
 ```
 https://tfa.digital.govt.nz/public/certificates/ca
